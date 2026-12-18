@@ -548,7 +548,7 @@ contents (replacing `htvault1.fnal.gov` with your master node's name):
     "address": "htvault1.fnal.gov:8201",
     "non_voter": false
   }
-}
+]
 ```
 Then restart or start the vault service on that machine.  After it is
 back up it will remove the `peers.json` file.  The other two machines
