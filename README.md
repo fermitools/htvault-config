@@ -44,7 +44,7 @@ If you want to enable debugging, uncomment the indicated line in
 Put X.509 host credentials in `/etc/htvault-config/hostcert.pem`
 and `/etc/htvault-config/hostkey.pem`.  The former should be
 world-readable and the latter should be owned by the
-'vault' user id and mode 400.  For a production system make sure that
+'openbao' user id and mode 400.  For a production system make sure that
 those credentials get renewed before expiry and vault gets restarted.
 
 Configuration parameters are done in YAML and can be placed in any
@@ -425,7 +425,7 @@ since it can grow large on a busy system.
 The default location is /var/log/htvault-config/auditlog.
 If you move it to a different location, you are responsible for rotating
 the log file.
-The directory will be automatically created and owned by the 'vault' user.
+The directory will be automatically created and owned by the 'openbao' user.
 If it is set to "none", no audit log will be created.
 This keyword may also be used in non-HA configurations, but if it is an
 HA configuration then the keyword needs to have the same value on all
